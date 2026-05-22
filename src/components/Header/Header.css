@@ -1,0 +1,121 @@
+.cabecalho-principal {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px clamp(18px, 4vw, 56px);
+  background-color: rgba(120, 19, 19, 0.96);
+  color: var(--branco);
+  box-shadow: 0 10px 28px rgba(74, 21, 8, 0.18);
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: transparent;
+  color: var(--branco);
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.logo img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 50%;
+  background-color: var(--creme-claro);
+}
+
+.menu-navegacao ul {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+}
+
+.menu-navegacao a,
+.menu-navegacao button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background-color: transparent;
+  color: rgba(255, 255, 255, 0.86);
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 700;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.menu-navegacao a:hover,
+.menu-navegacao a:focus-visible,
+.menu-navegacao button:hover,
+.menu-navegacao button:focus-visible,
+.menu-navegacao .ativo {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: var(--branco);
+  transform: translateY(-1px);
+}
+
+.menu-hamburger {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.12);
+  color: var(--branco);
+  cursor: pointer;
+}
+
+@media (max-width: 680px) {
+  .cabecalho-principal {
+    padding: 12px 16px;
+  }
+
+  .logo span {
+    display: none;
+  }
+
+  .menu-navegacao {
+    position: absolute;
+    top: 100%;
+    right: 16px;
+    display: none;
+    width: min(240px, calc(100vw - 32px));
+    padding: 12px;
+    border-radius: 16px;
+    background-color: rgba(120, 19, 19, 0.98);
+    box-shadow: 0 16px 36px rgba(74, 21, 8, 0.24);
+  }
+
+  .menu-navegacao-aberto {
+    display: block;
+  }
+
+  .menu-navegacao ul {
+    display: grid;
+    gap: 8px;
+  }
+
+  .menu-navegacao a,
+  .menu-navegacao button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .menu-hamburger {
+    display: inline-grid;
+    place-items: center;
+  }
+}

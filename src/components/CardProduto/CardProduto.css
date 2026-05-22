@@ -1,0 +1,118 @@
+.card-pizza {
+  display: flex;
+  flex-direction: column;
+  overflow: visible;
+  min-height: 100%;
+  background-color: var(--branco);
+  border: 1px solid rgba(234, 220, 205, 0.9);
+  border-radius: 24px;
+  box-shadow: var(--sombra);
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.card-pizza:hover {
+  border-color: rgba(165, 31, 31, 0.18);
+  transform: translateY(-6px);
+  box-shadow: var(--sombra-hover);
+}
+
+.imagem-pizza {
+  display: grid;
+  place-items: center;
+  min-height: 232px;
+  padding: 18px 20px 4px;
+  border-radius: 24px 24px 0 0;
+  background: linear-gradient(145deg, #fffaf2, #f8dfbf);
+}
+
+.imagem-pizza img {
+  width: min(230px, 94%);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  transform: translateY(-20px) scale(1.08);
+  filter: drop-shadow(0 22px 22px rgba(89, 38, 13, 0.26));
+  transition: transform 0.22s ease;
+}
+
+.card-pizza:hover .imagem-pizza img {
+  transform: translateY(-24px) scale(1.12);
+}
+
+.conteudo-card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px 20px 20px;
+}
+
+.conteudo-card h2 {
+  color: var(--vermelho-escuro);
+  font-size: 23px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.conteudo-card p {
+  flex: 1;
+  min-height: 66px;
+  color: var(--texto-suave);
+  font-size: 15px;
+}
+
+.rodape-card {
+  display: grid;
+  gap: 14px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.preco-pizza {
+  color: var(--vermelho-escuro);
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.botao-pedir {
+  width: 100%;
+  padding: 0 18px;
+}
+
+.controle-quantidade {
+  display: grid;
+  grid-template-columns: 46px 1fr 46px;
+  align-items: center;
+  min-height: 50px;
+  overflow: hidden;
+  border: 1px solid rgba(22, 138, 69, 0.28);
+  border-radius: 16px;
+  background-color: #eefaf2;
+}
+
+.botao-quantidade {
+  height: 100%;
+  background-color: transparent;
+  color: var(--verde-escuro);
+  cursor: pointer;
+  font-size: 22px;
+  font-weight: 900;
+  transition: background-color 0.2s ease;
+}
+
+.botao-quantidade:hover,
+.botao-quantidade:focus-visible {
+  background-color: rgba(22, 138, 69, 0.12);
+}
+
+.quantidade-card {
+  color: var(--texto);
+  text-align: center;
+  font-size: 18px;
+  font-weight: 900;
+}

@@ -1,0 +1,53 @@
+.form-contato {
+  display: grid;
+  gap: 18px;
+  width: min(720px, 100%);
+  padding: clamp(20px, 4vw, 30px);
+  border: 1px solid var(--borda);
+  border-radius: 24px;
+  background-color: rgba(255, 255, 255, 0.94);
+  box-shadow: var(--sombra);
+}
+
+.campo-formulario {
+  display: grid;
+  gap: 7px;
+}
+
+.campo-formulario label {
+  color: var(--texto-suave);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.campo-formulario input,
+.campo-formulario textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  background-color: var(--creme-claro);
+  color: var(--texto);
+  resize: vertical;
+}
+
+.campo-formulario input:focus,
+.campo-formulario textarea:focus {
+  border-color: var(--verde);
+}
+
+.erro-campo {
+  color: var(--vermelho);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.mensagem-sucesso {
+  padding: 14px;
+  border-radius: 14px;
+  background-color: #eefaf2;
+  color: var(--verde-escuro);
+  text-align: center;
+  font-weight: 800;
+}
